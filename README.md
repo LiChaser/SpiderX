@@ -130,7 +130,7 @@ Python 版本 3.13 后不行，因为 ddddocr 包会无法下载 1.5.5版本，�
 
 ## Star History
 
-[![Star History Chart](https://api.star-history.com/svg?repos=LiChaser/SpiderX&type=Date)](https://www.star-history.com/#LiChaser/SpiderX&Date)
+[![Star History Chart](https://star-history.dera.page/svg?repos=LiChaser/SpiderX&type=Date)](https://star-history.dera.page/#LiChaser/SpiderX&type=date)
 
 ## 公众号
 
